@@ -45,9 +45,7 @@ AI & Productivity
 
 📊 GitHub Statistics
 
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=kaio-souza&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaio-souza&layout=compact&theme=github_dark&hide_border=true" /> </p>
-
-<p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaio-souza&theme=github-dark-blue&hide_border=true" /> </p>
+<p align="center"> <img width="70%" src="https://streak-stats.demolab.com?user=kaio-souza&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" /> </p>
 
 📫 Connect with Me
 
